@@ -15,6 +15,6 @@ The lesson:
 
 Sometimes adding a simple feature into an existing system turned out to be an nightmarish task. In general, a system with n features will have n*n interactions between features. Therefore, adding 1 feature into 100 existing features is totally different from adding 1 feature into 10 existing features.
 
-I think who using tools must at least understand how his tools are created, or better than that, directly experience the creating processes of his tools. It would make every tool simpler and more reliable than before.
+I think who using tools must at least understand how his tools are created, or better than that, directly experience the creating processes of his tools. It would make every tool simpler and more reliable than ever.
 
 The lesson: **Simplex sigillum veri!**
