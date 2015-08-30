@@ -8,6 +8,7 @@ The Win32 API is designed for Cee language and the Win64 ABI is designed for mul
 
 The lesson:
 > We know that any chain is only as strong as its weakest link. This holds also for module hierarchies. Systems can be designed with utmost care and professionalism, yet they remain error-prone if built on a complex and unreliable platform.
+
 > Niklaus Wirth
 
 ### More features, more troubles
