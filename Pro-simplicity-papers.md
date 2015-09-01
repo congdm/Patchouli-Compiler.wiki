@@ -1,0 +1,2 @@
+* [A plea for lean software](http://inf.ethz.ch/personal/wirth/Articles/LeanSoftware.pdf)
+* [KEEPING IT SIMPLE : APPROACHES TO AND VALUE OF SIMPLICITY IN COMPUTATIONAL MODELLING, WITH EXAMPLES FROM MODELLING THE CORE OF THE ADVANCED GAS COOLED REACTOR](http://smirt23.uk/attachments/SMiRT-23_Paper_103.pdf)
