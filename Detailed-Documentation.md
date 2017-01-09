@@ -27,6 +27,14 @@ BEGIN
 END ImportProc;
 ```
 
+## ARRAY [untagged] OF ... formal parameter
+
+**Reason for introducing:** It doesn't have an additional length descriptor and therefore, compatible with C array parameter.
+
+**Note:** Restricted, cannot do array assignment or string comparison on this kind of parameter.
+
+**Example:** `MessageBoxW: PROCEDURE(hWnd: INTEGER; lpText, lpCaption: ARRAY [untagged] OF CHAR; uType: INTEGER);
+
 ## Pragma
 Here is the list of compiler pragma:
 
