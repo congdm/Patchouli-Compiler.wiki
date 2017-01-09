@@ -65,7 +65,7 @@ See module Rtl.mod for example implementation. Type desc structure is same as in
 
 Garbage Collector is as same as in Project Oberon 2013, without stack scanning. Instead of writing program as a single continuous thread of execution, now the program should be written as multiple phases process, with garbage collection possibly happen between each phase.
 
-The Run Time Library won't GC automatically, the programmer must explicitly call Rtl.Collect procedure.
+The Run Time Library won't do GC automatically, instead, the programmer must explicitly call Rtl.Collect procedure.
 
 ## Debugging facility
 
