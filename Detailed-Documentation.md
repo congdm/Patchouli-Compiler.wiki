@@ -29,7 +29,7 @@ END ImportProc;
 
 ## ARRAY [untagged] OF ... formal parameter
 
-**Reason for introducing:** It doesn't have an additional length descriptor and therefore, compatible with C array parameter.
+**Reason for introducing:** It doesn't have an additional length descriptor and therefore, is compatible with C array parameter.
 
 **Note:** Restricted, cannot do array assignment or string comparison on this kind of parameter.
 
