@@ -57,6 +57,7 @@ The Run Time Library can be written in any language (not necessary Oberon). It m
 ```modula-2
 PROCEDURE New(VAR ptr: INTEGER; tdAdr: INTEGER); (* dynamic memory allocator *)
 PROCEDURE Register(modAdr: INTEGER); (* Oberon modules will call this function during initialization *)
+PROCEDURE Halt(exitCode: INTEGER);
 ```
 
 See module Rtl.mod for example implementation. Type desc structure is same as in Project Oberon, with each word be 64-bit, instead of 32-bit, and the max level of extension is 7, instead of 3.
